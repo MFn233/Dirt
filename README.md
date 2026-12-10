@@ -16,7 +16,6 @@ Dirt — a Minecraft **rd-132211** modpack on Fabric Loader 0.17.3.
 | [ModernMouseKey](https://github.com/yiyuyan/ModernMouseKey) | Swaps break/place buttons, sets window title and icon |
 | [McmodSplashRd](https://github.com/yiyuyan/McmodSplashRd) | Splash texts from MC百科 |
 | [RD-Crosshair](https://github.com/MFn233/rd-crosshair) | Crosshair in the center of the screen |
-| [RDSprint](https://github.com/MFn233/rd-sprint) | Sprint: hold Ctrl, or double-tap forward |
 
 ## License
 
